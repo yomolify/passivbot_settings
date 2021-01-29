@@ -1,0 +1,17 @@
+{
+    "ddown_factor": 0.014,
+    "default_qty": -0.0903,
+    "grid_coefficient": 200,
+    "grid_spacing": 0.0038,
+    "indicator_settings": {"ema": {"span": 16318}},
+    "liq_diff_threshold": 0.04,
+    "leverage": 50,
+    "balance": -0.1,
+    "market_stop_loss": true,
+    "max_markup": 0.01085,
+    "min_markup": 0.00007,
+    "n_close_orders": 12,
+    "n_entry_orders": 8,
+    "stop_loss_pos_reduction": 0.005,
+    "symbol": "ETHUSD"
+}
